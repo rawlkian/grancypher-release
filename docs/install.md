@@ -3,7 +3,7 @@
 ## 系统要求
 
 - Windows 10 1809（build 17763）或更新版本。
-- x64 系统；本次提供 Windows x64 发行包。
+- x64 系统；请选择 Windows x64 发行包。
 - 可写的安装或数据目录，以及足够的磁盘空间。
 
 发行包已包含 Qt 6、CEF 和运行库。无需额外安装 WebView2、.NET 或 Windows App SDK。
@@ -15,11 +15,11 @@
 | 安装版 | `Setup-win-x64` 的 `.exe` 文件 | 默认使用当前用户的数据目录；可在初始设置中选择位置 |
 | 便携版 | `Portable-win-x64` 的 `.zip` 文件 | 默认使用程序目录下的 `Data` 文件夹 |
 
-从 [1.0.5 正式版 Release](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.5) 下载。GitHub 附件提供 SHA-256 摘要，便携包内附运行文件校验清单。
+从 [最新版发布页](https://github.com/rawlkian/grancypher-release/releases/latest) 下载。GitHub 附件提供 SHA-256 摘要，便携包内附运行文件校验清单。
 
 ## 安装版
 
-![Grancypher 安装向导示例](img/installer-1.0.0.png)
+![Grancypher 安装向导示例（旧版截图）](img/installer-1.0.0.png)
 
 1. 完全退出所有 Grancypher 窗口。
 2. 运行安装程序，选择语言与安装目录。
@@ -38,4 +38,4 @@
 
 ## 从旧版升级
 
-**0.x 旧版无法直接通过程序内升级到 1.x 重写版。** 请先阅读[升级说明](updates.md)，备份数据后下载完整包重新安装。1.x 用户可在“关于 Grancypher”检查并安装更新。
+**0.x 旧版无法直接通过程序内升级到 1.x 重写版。** 请先阅读[升级说明](updates.md)，备份数据后下载完整包重新安装。1.0.12 及以上版本可在“关于 Grancypher”检查更新；程序包、完整包和手动更新的区别见[更新说明](updates.md)。

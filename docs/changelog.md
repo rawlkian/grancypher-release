@@ -1,5 +1,79 @@
 # 更新日志
 
+以下为发布要点；完整变更、安装包和校验文件请见 [GitHub Releases](https://github.com/rawlkian/grancypher-release/releases)。
+
+## [1.0.23](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.23)
+
+- 悬浮书签栏恢复位置和宽度时考虑屏幕可用空间，修复关闭贴边吸附后重启可能跑出屏幕的问题。
+
+## [1.0.22](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.22)
+
+- 太郎与普通扩展侧栏开关不再累积窗口偏移；普通扩展侧栏支持拖动分隔条调宽度。
+
+## [1.0.21](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.21)
+
+- 悬浮书签栏可选择跟随主窗口移动；关闭双视图的一侧时保留另一侧边缘；程序内日志仅显示当前版本。
+
+## [1.0.20](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.20)
+
+- 修复反引号键作为速达键时游戏页面不响应的问题。
+
+## [1.0.19](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.19)
+
+- 页面快捷键按鼠标所在网页触发，覆盖双窗格和后开的窗口；老板键统一处理各配置的相关窗口。
+
+## [1.0.18](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.18)
+
+- 新窗口和新窗格按各自页面恢复设置，不再改写已打开窗口的滚动条、拖动和右键行为。
+
+## [1.0.17](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.17)
+
+- 配置列表可排序；优化分屏尺寸更新与缓存队列处理，并补充性能采集。
+
+## [1.0.16](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.16)
+
+- 异步启动更新程序，原子保存配置与书签，侧栏贯通整页高度。
+
+## [1.0.15](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.15)
+
+- 修复扩展侧栏初始化及太郎实时战斗数据连接。
+
+## [1.0.14](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.14)
+
+- 更新包解压不完整时不再覆盖现有安装，并统一书签工具图标大小。
+
+## [1.0.13](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.13)
+
+- 图标管理的书签区顺序应用到各书签栏；顶部和底部书签栏增加留白。
+
+## [1.0.12](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.12)
+
+- CEF 不变时可下载较小的程序包；修复伪装进程名后应用内更新失败。
+
+## [1.0.11](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.11)
+
+- 修复重载本地文件夹扩展后可能停用的问题。
+
+## [1.0.10](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.10)
+
+- 改进分离模式下的太郎任务栏预览及吸附窗口拖动。
+
+## [1.0.9](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.9)
+
+- 新增自动裁切档位和可选的国内更新下载加速。
+
+## [1.0.8](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.8)
+
+- 修复游戏右缘裁切，新增太郎弹窗联动开关，关闭日志后不再写入运行日志。
+
+## [1.0.7](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.7)
+
+- 默认图形路径由 Chromium 选择，高级覆盖项移至开发者模式；启动更新提示可延后或跳过。
+
+## [1.0.6](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.6)
+
+- 增加太郎侧栏/弹窗选项和裁切开关，修复游戏静音、进程名伪装及侧栏拖动相关问题。
+
 ## 1.0.5 正式版 · 2026-11-10
 
 ### 游戏画面适配
