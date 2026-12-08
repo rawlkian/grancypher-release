@@ -15,7 +15,7 @@
 | 安装版 | `Setup-win-x64` 的 `.exe` 文件 | 默认使用当前用户的数据目录；可在初始设置中选择位置 |
 | 便携版 | `Portable-win-x64` 的 `.zip` 文件 | 默认使用程序目录下的 `Data` 文件夹 |
 
-从 [1.0.5 正式版 Release](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.5) 下载。GitHub 附件提供 SHA-256 摘要，便携包内附运行文件校验清单。
+从 [最新版发布页](https://github.com/rawlkian/grancypher-release/releases/latest) 下载。GitHub 附件提供 SHA-256 摘要，便携包内附运行文件校验清单。
 
 ## 安装版
 
@@ -38,4 +38,4 @@
 
 ## 从旧版升级
 
-**0.x 旧版无法直接通过程序内升级到 1.x 重写版。** 请先阅读[升级说明](updates.md)，备份数据后下载完整包重新安装。1.x 用户可在“关于 Grancypher”检查并安装更新。
+**0.x 旧版无法直接通过程序内升级到 1.x 重写版。** 请先阅读[升级说明](updates.md)，备份数据后下载完整包重新安装。1.0.12 及以上版本可在“关于 Grancypher”检查并安装更新。
