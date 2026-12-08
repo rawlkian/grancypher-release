@@ -1,16 +1,18 @@
 # 常见问题
 
-## 旧版为什么不能直接更新到 1.0.0？
+## 0.x 为什么不能直接升级到当前版本？
 
-1.0.0 更换了界面框架与浏览器内核。此次需要从 [GitHub Release](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.0)下载完整发行包重新安装，不能仅覆盖主程序。
+0.x 使用 WebView2，1.x 使用 Qt 6 与 Chromium（CEF）。先备份配置和书签，再从[最新版发布页](https://github.com/rawlkian/grancypher-release/releases/latest)下载完整发行包并装到新目录。不要覆盖旧版主程序，详见[迁移步骤](updates.md)。
 
 ## 是否需要安装 WebView2 或 .NET？
 
-不需要。1.0.0 发行包包含 Qt 6 与 CEF 运行文件，旧版的组件要求不再适用。
+不需要。当前发行包包含 Qt 6 与 CEF 运行文件，旧版的组件要求不再适用。
 
 ## 为什么下载体积比旧版大？
 
 新版随包提供完整浏览器内核与运行库，不再依赖系统 WebView2。
+
+CEF 未变化时，1.0.12 及以上版本可通过程序内更新获取较小的程序包，通常不用重复下载完整运行库。详见[更新说明](updates.md)。
 
 ## 为什么需要重新登录？
 

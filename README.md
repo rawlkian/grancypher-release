@@ -10,7 +10,7 @@
 - [使用手册](https://rawlkian.github.io/grancypher-release/)
 - [问题反馈](https://github.com/rawlkian/grancypher-release/issues)
 
-**1.0.12 及以上版本可在“关于 Grancypher”检查并安装更新。0.x 旧版用户需要下载完整安装包或便携包，备份数据后重新安装，不要仅替换主程序文件。** 迁移步骤见[升级说明](https://rawlkian.github.io/grancypher-release/updates/)。
+**1.0.12 及以上版本可在“关于 Grancypher”检查更新；CEF 未变化时可下载较小的程序包。0.x 旧版用户需要下载完整安装包或便携包，备份数据后重新安装，不要仅替换主程序文件。** 迁移步骤见[升级说明](https://rawlkian.github.io/grancypher-release/updates/)。
 
 | 发行包 | 使用方式 |
 | --- | --- |
