@@ -43,7 +43,7 @@ hide:
 
 ## 版本说明
 
-本手册按目前可核实的 **Grancypher 1.0.23** 发布说明更新。新版本的差异请查看[最新版发布说明](https://github.com/rawlkian/grancypher-release/releases/latest)。新版使用 Qt 6 与 Chromium（CEF），发行包包含所需运行文件，无需另行安装 WebView2、.NET 或 Windows App SDK。
+本手册按目前可核实的 **Grancypher 1.0.24** 发布说明更新。新版本的差异请查看[最新版发布说明](https://github.com/rawlkian/grancypher-release/releases/latest)。新版使用 Qt 6 与 Chromium（CEF），发行包包含所需运行文件，无需另行安装 WebView2、.NET 或 Windows App SDK。
 
 程序支持简体中文、繁體中文、English 和日本語。界面语言立即切换；浏览器内部菜单语言在重启后生效。
 

@@ -2,6 +2,13 @@
 
 以下为发布要点；完整变更、安装包和校验文件请见 [GitHub Releases](https://github.com/rawlkian/grancypher-release/releases)。
 
+## [1.0.24](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.24)
+
+- 网络代理新增「直接连接」模式：不经过任何代理直接访问游戏，修改后需重启生效。
+- 设置界面重新整理功能分区，新增独立的「太郎」页，去掉冗长说明并改用提示气泡与占位文字，布局更紧凑。
+- 配置管理每个配置行新增「添加到桌面」和「打开配置文件夹」按钮，状态标签移到配置名后。
+- 侧边栏图标加深按重点色自动调配的颜色以提高对比度，保持原有线宽。
+
 ## [1.0.23](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.23)
 
 - 悬浮书签栏恢复位置和宽度时考虑屏幕可用空间，修复关闭贴边吸附后重启可能跑出屏幕的问题。
