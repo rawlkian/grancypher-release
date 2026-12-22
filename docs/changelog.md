@@ -2,6 +2,14 @@
 
 以下为发布要点；完整变更、安装包和校验文件请见 [GitHub Releases](https://github.com/rawlkian/grancypher-release/releases)。
 
+## [1.0.25](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.25)
+
+- 扩展管理页面改为 Grancypher 风格，左侧列表、右侧详情与设置卡片，主题与外壳保持一致。
+- 开发者模式默认开启，旧版配置首次升级自动迁移，可在页面内关闭并保存。
+- 侧栏「扩展管理」弹出面板改为圆角自绘浮层，显示扩展图标、版本与启停状态。
+- 太郎与扩展侧边栏记住拖动后的宽度，重启后恢复。
+- 修复窗口边缘难以拖动调整大小的问题，并优化标题栏文字垂直居中。
+
 ## [1.0.24](https://github.com/rawlkian/grancypher-release/releases/tag/v1.0.24)
 
 - 网络代理新增「直接连接」模式：不经过任何代理直接访问游戏，修改后需重启生效。
